@@ -1,0 +1,15 @@
+.env
+.env.local
+*.log
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/.gradle/
+ios/Pods/
+node_modules/
+dist/
+.turbo/
+.DS_Store
+google-services.json
+GoogleService-Info.plist

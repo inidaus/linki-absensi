@@ -1,0 +1,25 @@
+project_id = "elvelvpnhydgsqlyigni"
+
+[api]
+enabled = true
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["attendance://auth-callback"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+
+[storage]
+enabled = true
+file_size_limit = "8MiB"
+
+[functions.attendance-check]
+verify_jwt = true
+
+[functions.notify]
+verify_jwt = true
